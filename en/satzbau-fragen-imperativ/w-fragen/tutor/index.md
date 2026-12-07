@@ -56,7 +56,7 @@ English *where* splits into three German W-words depending on direction:
 Comparing wo, woher, and wohin:
 - W-word | Meaning | Example
 - **wo** | where (location, no movement) | Wo wohnst du? — In Lindenberg.
-- **woher** | where from (origin) | Woher kommst du? — Aus den USA.
+- **woher** | where from (origin) | Woher kommst du? — Aus England.
 - **wohin** | where to (destination) | Wohin gehst du? — In die Schule.
 
 **Remember: Wie heißt du? — not Was!**
@@ -85,7 +85,7 @@ To ask someone's name in German, use **Wie**: *Wie heißt du?* (literally *How a
 - Answer format: choose a word for each gap
 - How the app counts mistakes of form: capital letters wrong, accents wrong, hyphen wrong, apostrophe wrong, punctuation wrong
 - Items (start → solution):
-1. Where are you from, Peter? — From Boston. → Woher kommst du, Peter?
+1. Where are you from, Peter? — From England. → Woher kommst du, Peter?
 2. Where are you going now? — To the bakery. → Wohin gehst du jetzt?
 3. Where is the train station? — In the center. → Wo ist der Bahnhof?
 4. When does German class start? — At eight o'clock. → Wann beginnt der Deutschunterricht?

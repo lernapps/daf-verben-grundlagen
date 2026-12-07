@@ -41,7 +41,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 ### Kapitel „Pronomen und Verben im Präsens“
 
 - Selbsteinschätzung des Kapitels
-- „Personalpronomen im Nominativ“ · Aufgaben A1, A2
+- „Personalpronomen: Wer handelt? (Nominativ)“ · Aufgaben A1, A2
 - „Die Verben sein und haben“ · Aufgaben A3
 - „Regelmäßige Verben im Präsens“ · Aufgaben A4
 - „Verben mit Vokalwechsel“ · Aufgaben A5, A6
@@ -58,12 +58,12 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 - Selbsteinschätzung des Kapitels
 - „Trennbare Verben und die Satzklammer“
-- „Position-0-Konjunktionen (ADUSO)“
+- „Bindewörter auf Position 0 (ADUSO)“
 
 ## Die Aufgaben dieser Selbsteinschätzung
 
-- A1: Aufgabe pronomen-waehlen der Seite „Personalpronomen im Nominativ“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A2: Aufgabe pronomen-luecken der Seite „Personalpronomen im Nominativ“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A1: Aufgabe pronomen-waehlen der Seite „Personalpronomen: Wer handelt? (Nominativ)“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A2: Aufgabe pronomen-luecken der Seite „Personalpronomen: Wer handelt? (Nominativ)“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A3: Aufgabe sein-haben-saetze der Seite „Die Verben sein und haben“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A4: Aufgabe regelmaessig-luecken der Seite „Regelmäßige Verben im Präsens“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A5: Aufgabe vokalwechsel-wahl der Seite „Verben mit Vokalwechsel“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)

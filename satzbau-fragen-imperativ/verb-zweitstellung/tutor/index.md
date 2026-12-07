@@ -39,11 +39,11 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Verb-Zweitstellung im Hauptsatz“
 
-Deutsche Aussagesätze mit dem konjugierten Verb auf Position 2 bauen — auch mit Zeit oder Ort auf Position 1 (Inversion).
+Deutsche Aussagesätze mit dem Verb auf Position 2 bauen — auch wenn Zeit oder Ort nach vorn rutschen.
 
 ### Der feste Verb-Anker auf Position 2
 
-Peter plant seine Woche in Lindenberg. Im deutschen Aussagesatz gilt eine eiserne Regel: Das konjugierte Verb bleibt auf **Position 2** verankert — egal welche Satzkarte nach vorn rutscht.
+Peter plant seine Woche in Lindenberg. Im deutschen Aussagesatz gilt eine eiserne Regel: Das Verb mit seiner passenden Endung bleibt auf **Position 2** verankert — egal welche Satzkarte nach vorn rutscht (Subjekt und Verb tauschen dann einfach den Platz).
 
 Bild: Satzkarten für Verb-Zweitstellung: Satz A zeigt Peter (Pos. 1), wohnt (Pos. 2 Verb), heute in Lindenberg (Rest). Satz B zeigt Heute (Pos. 1), wohnt (Pos. 2 Verb), Peter (Subjekt), in Lindenberg (Rest). Bildunterschrift: Wenn Zeit oder Ort auf Position 1 wandern, rutscht das Subjekt direkt hinter den Verb-Anker.
 

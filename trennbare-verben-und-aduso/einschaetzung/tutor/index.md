@@ -41,7 +41,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 ### Kapitel „Pronomen und Verben im Präsens“
 
 - Selbsteinschätzung des Kapitels
-- „Personalpronomen im Nominativ“
+- „Personalpronomen: Wer handelt? (Nominativ)“
 - „Die Verben sein und haben“
 - „Regelmäßige Verben im Präsens“
 - „Verben mit Vokalwechsel“
@@ -58,11 +58,11 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 - Selbsteinschätzung des Kapitels
 - „Trennbare Verben und die Satzklammer“ · Aufgaben A1, A2
-- „Position-0-Konjunktionen (ADUSO)“ · Aufgaben A3, A4
+- „Bindewörter auf Position 0 (ADUSO)“ · Aufgaben A3, A4
 
 ## Die Aufgaben dieser Selbsteinschätzung
 
 - A1: Aufgabe trennbar-ordnen der Seite „Trennbare Verben und die Satzklammer“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A2: Aufgabe trennbar-luecken der Seite „Trennbare Verben und die Satzklammer“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A3: Aufgabe aduso-waehlen der Seite „Position-0-Konjunktionen (ADUSO)“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A4: Aufgabe aduso-verbinden der Seite „Position-0-Konjunktionen (ADUSO)“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A3: Aufgabe aduso-waehlen der Seite „Bindewörter auf Position 0 (ADUSO)“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A4: Aufgabe aduso-verbinden der Seite „Bindewörter auf Position 0 (ADUSO)“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)

@@ -41,7 +41,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 ### Kapitel „Pronomen und Verben im Präsens“
 
 - Selbsteinschätzung des Kapitels
-- „Personalpronomen im Nominativ“ · Aufgaben A1, A2
+- „Personalpronomen: Wer handelt? (Nominativ)“ · Aufgaben A1, A2
 - „Die Verben sein und haben“ · Aufgaben A3
 - „Regelmäßige Verben im Präsens“ · Aufgaben A4
 - „Verben mit Vokalwechsel“ · Aufgaben A5, A6
@@ -58,12 +58,12 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 - Selbsteinschätzung des Kapitels
 - „Trennbare Verben und die Satzklammer“ · Aufgaben A13, A14
-- „Position-0-Konjunktionen (ADUSO)“ · Aufgaben A15, A16
+- „Bindewörter auf Position 0 (ADUSO)“ · Aufgaben A15, A16
 
 ## Die Aufgaben dieser Selbsteinschätzung
 
-- A1: Aufgabe pronomen-waehlen der Seite „Personalpronomen im Nominativ“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A2: Aufgabe pronomen-luecken der Seite „Personalpronomen im Nominativ“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A1: Aufgabe pronomen-waehlen der Seite „Personalpronomen: Wer handelt? (Nominativ)“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A2: Aufgabe pronomen-luecken der Seite „Personalpronomen: Wer handelt? (Nominativ)“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A3: Aufgabe sein-haben-saetze der Seite „Die Verben sein und haben“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A4: Aufgabe regelmaessig-luecken der Seite „Regelmäßige Verben im Präsens“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A5: Aufgabe vokalwechsel-wahl der Seite „Verben mit Vokalwechsel“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
@@ -76,5 +76,5 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - A12: Aufgabe imperativ-luecken der Seite „Imperativ (du, ihr, Sie)“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A13: Aufgabe trennbar-ordnen der Seite „Trennbare Verben und die Satzklammer“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A14: Aufgabe trennbar-luecken der Seite „Trennbare Verben und die Satzklammer“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A15: Aufgabe aduso-waehlen der Seite „Position-0-Konjunktionen (ADUSO)“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A16: Aufgabe aduso-verbinden der Seite „Position-0-Konjunktionen (ADUSO)“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A15: Aufgabe aduso-waehlen der Seite „Bindewörter auf Position 0 (ADUSO)“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A16: Aufgabe aduso-verbinden der Seite „Bindewörter auf Position 0 (ADUSO)“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)

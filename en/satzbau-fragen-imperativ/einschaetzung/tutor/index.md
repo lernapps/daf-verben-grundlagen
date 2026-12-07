@@ -41,7 +41,7 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 ### Chapter “Pronouns and Present-Tense Verbs”
 
 - self-assessment of the chapter
-- “Personal Pronouns (Nominative)”
+- “Subject Pronouns: Who Does It? (Nominative)”
 - “Verbs sein and haben”
 - “Regular Verbs in the Present Tense”
 - “Stem-Changing Present Verbs”
@@ -58,7 +58,7 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 - self-assessment of the chapter
 - “Separable Prefix Verbs and the Sentence Bracket”
-- “Coordinating Conjunctions (Position 0)”
+- “Joining Words in Position 0 (ADUSO)”
 
 ## The tasks of this self-assessment
 

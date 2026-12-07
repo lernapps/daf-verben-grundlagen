@@ -41,7 +41,7 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 ### Chapter “Pronouns and Present-Tense Verbs”
 
 - self-assessment of the chapter
-- “Personal Pronouns (Nominative)”
+- “Subject Pronouns: Who Does It? (Nominative)”
 - “Verbs sein and haben”
 - “Regular Verbs in the Present Tense”
 - “Stem-Changing Present Verbs”
@@ -58,11 +58,11 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 - self-assessment of the chapter
 - “Separable Prefix Verbs and the Sentence Bracket” · Tasks A1, A2
-- “Coordinating Conjunctions (Position 0)” · Tasks A3, A4
+- “Joining Words in Position 0 (ADUSO)” · Tasks A3, A4
 
 ## The tasks of this self-assessment
 
 - A1: exercise trennbar-ordnen of the page “Separable Prefix Verbs and the Sentence Bracket” (always the same task, on its page too: right may be remembered)
 - A2: exercise trennbar-luecken of the page “Separable Prefix Verbs and the Sentence Bracket” (always the same task, on its page too: right may be remembered)
-- A3: exercise aduso-waehlen of the page “Coordinating Conjunctions (Position 0)” (always the same task, on its page too: right may be remembered)
-- A4: exercise aduso-verbinden of the page “Coordinating Conjunctions (Position 0)” (always the same task, on its page too: right may be remembered)
+- A3: exercise aduso-waehlen of the page “Joining Words in Position 0 (ADUSO)” (always the same task, on its page too: right may be remembered)
+- A4: exercise aduso-verbinden of the page “Joining Words in Position 0 (ADUSO)” (always the same task, on its page too: right may be remembered)

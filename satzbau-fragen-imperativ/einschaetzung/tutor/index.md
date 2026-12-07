@@ -41,7 +41,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 ### Kapitel „Pronomen und Verben im Präsens“
 
 - Selbsteinschätzung des Kapitels
-- „Personalpronomen im Nominativ“
+- „Personalpronomen: Wer handelt? (Nominativ)“
 - „Die Verben sein und haben“
 - „Regelmäßige Verben im Präsens“
 - „Verben mit Vokalwechsel“
@@ -58,7 +58,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 - Selbsteinschätzung des Kapitels
 - „Trennbare Verben und die Satzklammer“
-- „Position-0-Konjunktionen (ADUSO)“
+- „Bindewörter auf Position 0 (ADUSO)“
 
 ## Die Aufgaben dieser Selbsteinschätzung
 

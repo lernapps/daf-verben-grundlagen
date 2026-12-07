@@ -41,7 +41,7 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 ### Chapter “Pronouns and Present-Tense Verbs”
 
 - self-assessment of the chapter
-- “Personal Pronouns (Nominative)” · Tasks A1, A2
+- “Subject Pronouns: Who Does It? (Nominative)” · Tasks A1, A2
 - “Verbs sein and haben” · Tasks A3
 - “Regular Verbs in the Present Tense” · Tasks A4
 - “Stem-Changing Present Verbs” · Tasks A5, A6
@@ -58,12 +58,12 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 - self-assessment of the chapter
 - “Separable Prefix Verbs and the Sentence Bracket” · Tasks A13, A14
-- “Coordinating Conjunctions (Position 0)” · Tasks A15, A16
+- “Joining Words in Position 0 (ADUSO)” · Tasks A15, A16
 
 ## The tasks of this self-assessment
 
-- A1: exercise pronomen-waehlen of the page “Personal Pronouns (Nominative)” (always the same task, on its page too: right may be remembered)
-- A2: exercise pronomen-luecken of the page “Personal Pronouns (Nominative)” (always the same task, on its page too: right may be remembered)
+- A1: exercise pronomen-waehlen of the page “Subject Pronouns: Who Does It? (Nominative)” (always the same task, on its page too: right may be remembered)
+- A2: exercise pronomen-luecken of the page “Subject Pronouns: Who Does It? (Nominative)” (always the same task, on its page too: right may be remembered)
 - A3: exercise sein-haben-saetze of the page “Verbs sein and haben” (always the same task, on its page too: right may be remembered)
 - A4: exercise regelmaessig-luecken of the page “Regular Verbs in the Present Tense” (always the same task, on its page too: right may be remembered)
 - A5: exercise vokalwechsel-wahl of the page “Stem-Changing Present Verbs” (always the same task, on its page too: right may be remembered)
@@ -76,5 +76,5 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 - A12: exercise imperativ-luecken of the page “Imperative (du, ihr, Sie)” (always the same task, on its page too: right may be remembered)
 - A13: exercise trennbar-ordnen of the page “Separable Prefix Verbs and the Sentence Bracket” (always the same task, on its page too: right may be remembered)
 - A14: exercise trennbar-luecken of the page “Separable Prefix Verbs and the Sentence Bracket” (always the same task, on its page too: right may be remembered)
-- A15: exercise aduso-waehlen of the page “Coordinating Conjunctions (Position 0)” (always the same task, on its page too: right may be remembered)
-- A16: exercise aduso-verbinden of the page “Coordinating Conjunctions (Position 0)” (always the same task, on its page too: right may be remembered)
+- A15: exercise aduso-waehlen of the page “Joining Words in Position 0 (ADUSO)” (always the same task, on its page too: right may be remembered)
+- A16: exercise aduso-verbinden of the page “Joining Words in Position 0 (ADUSO)” (always the same task, on its page too: right may be remembered)

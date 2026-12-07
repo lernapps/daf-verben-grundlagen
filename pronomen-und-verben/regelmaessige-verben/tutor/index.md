@@ -43,7 +43,7 @@ Regelmäßige deutsche Verben wie wohnen, lernen, spielen, arbeiten und heißen 
 
 ### Erster Schultag in Klasse 6
 
-Am Montag geht Peter mit Lukas in die 6. Klasse in Lindenberg. Sie treffen Nadia: *Ich wohne hier, ich lerne Deutsch und wir spielen zusammen Tischtennis.*
+Am Montag geht Peter mit Lukas in die 6. Klasse in Lindenberg. Sie treffen Nadia: *Ich wohne hier, ich lerne Deutsch und wir spielen zusammen Tischtennis.* Jedes deutsche Verb startet mit der Grundform im Wörterbuch (**Infinitiv**, meist auf **-en**, wie *lern-en*). Nimm **-en** weg, dann bleibt der **Stamm** (*lern-*), an den du die passende Endung hängst.
 
 - Aufgabe `regelmaessig-einstieg` (unten)
 
@@ -80,7 +80,7 @@ Vokabeln (Deutsch – Englisch): Häufige regelmäßige Verben in Lindenberg
 
 ### Aufgabe regelmaessig-einstieg
 
-- Aufgabe: Der Infinitiv ist *lernen* (Stamm: *lern-*). Wie lautet die Form für *du*?
+- Aufgabe: Die Grundform ist lernen (Stamm: lern-). Wie lautet die Form für du?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ du lernst – Richtig: Stamm lern- plus Endung -st für du.

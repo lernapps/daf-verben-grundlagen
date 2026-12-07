@@ -43,7 +43,7 @@ Conjugate regular German verbs such as wohnen, lernen, spielen, arbeiten, and he
 
 ### First School Day in Year 6
 
-On Monday Peter starts Year 6 in Lindenberg with Lukas. They meet Nadia: *Ich wohne hier, ich lerne Deutsch und wir spielen zusammen Tischtennis.*
+On Monday Peter starts Year 6 in Lindenberg with Lukas. They meet Nadia: *Ich wohne hier, ich lerne Deutsch und wir spielen zusammen Tischtennis.* Every German verb starts with a dictionary base form (the **infinitive**, usually ending in **-en**, like *lern-en*). Drop **-en** to get the **stem** (*lern-*), then snap on the ending for the person.
 
 - Exercise `regelmaessig-einstieg` (below)
 
@@ -80,7 +80,7 @@ Vocabulary (German – English): Common regular verbs in Lindenberg
 
 ### Exercise regelmaessig-einstieg
 
-- Task: The infinitive is *lernen* (stem: *lern-*). What is the form for *du*?
+- Task: The base form (infinitive) is lernen (stem: lern-). What is the form for du?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ du lernst – Correct: stem lern- plus ending -st for du.

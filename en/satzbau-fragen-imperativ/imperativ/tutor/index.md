@@ -43,7 +43,7 @@ Give instructions, tips, and polite requests using the imperative for du, ihr, a
 
 ### Tips and Instructions in Lindenberg
 
-Just like in yes/no questions, the verb stands in **Position 1** in the imperative. Depending on who you address, German has three forms: **du**, **ihr**, and **Sie**.
+For giving tips, commands, or polite requests (the **imperative**), the verb stands in **Position 1**, just like in yes/no questions. Depending on who you address, German has three forms: **du**, **ihr**, and **Sie**.
 
 - Exercise `imperativ-einstieg` (below)
 

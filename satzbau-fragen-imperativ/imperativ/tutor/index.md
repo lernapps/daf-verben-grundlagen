@@ -43,7 +43,7 @@ Anweisungen, Tipps und höfliche Bitten mit dem Imperativ für du, ihr und Sie b
 
 ### Tipps und Anweisungen in Lindenberg
 
-Wie bei der Ja-/Nein-Frage steht das Verb im Imperativ auf **Position 1**. Je nachdem, wen man anspricht, gibt es drei Formen: **du**, **ihr** und **Sie**.
+Für Tipps, Bitten und Anweisungen (**Imperativ**) steht das Verb genau wie bei der Ja-/Nein-Frage auf **Position 1**. Je nachdem, wen man anspricht, gibt es drei Formen: **du**, **ihr** und **Sie**.
 
 - Aufgabe `imperativ-einstieg` (unten)
 

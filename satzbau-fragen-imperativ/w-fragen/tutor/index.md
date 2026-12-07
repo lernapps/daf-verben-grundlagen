@@ -56,7 +56,7 @@ Englisch *where* entspricht im Deutschen drei verschiedenen W-Wörtern — je na
 wo, woher und wohin im Vergleich:
 - W-Wort | Bedeutung | Beispiel
 - **wo** | where (Ort, Ruhe) | Wo wohnst du? — In Lindenberg.
-- **woher** | where from (Herkunft) | Woher kommst du? — Aus den USA.
+- **woher** | where from (Herkunft) | Woher kommst du? — Aus England.
 - **wohin** | where to (Ziel) | Wohin gehst du? — In die Schule.
 
 **Merke: Wie heißt du? — nicht Was!**
@@ -85,7 +85,7 @@ Nach dem Namen fragt man auf Deutsch mit **Wie**: *Wie heißt du?* (wörtlich: *
 - Antwortformat: für jede Lücke ein Wort wählen
 - Wie die App Fehler der Form zählt: Groß- und Kleinschreibung falsch, Akzente falsch, Bindestrich falsch, Apostroph falsch, Satzzeichen falsch
 - Einträge (Vorgabe → Lösung):
-1. Where are you from, Peter? — From Boston. → Woher kommst du, Peter?
+1. Where are you from, Peter? — From England. → Woher kommst du, Peter?
 2. Where are you going now? — To the bakery. → Wohin gehst du jetzt?
 3. Where is the train station? — In the center. → Wo ist der Bahnhof?
 4. When does German class start? — At eight o'clock. → Wann beginnt der Deutschunterricht?

@@ -5,8 +5,8 @@
     {
       "path": "pronomen-und-verben/personalpronomen/",
       "title": {
-        "de": "Personalpronomen im Nominativ",
-        "en": "Personal Pronouns (Nominative)"
+        "de": "Personalpronomen: Wer handelt? (Nominativ)",
+        "en": "Subject Pronouns: Who Does It? (Nominative)"
       },
       "competencies": [
         "personalpronomen-nominativ"
@@ -95,8 +95,8 @@
     {
       "path": "trennbare-verben-und-aduso/konjunktionen-aduso/",
       "title": {
-        "de": "Position-0-Konjunktionen (ADUSO)",
-        "en": "Coordinating Conjunctions (Position 0)"
+        "de": "Bindewörter auf Position 0 (ADUSO)",
+        "en": "Joining Words in Position 0 (ADUSO)"
       },
       "competencies": [
         "konjunktionen-aduso"

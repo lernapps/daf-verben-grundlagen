@@ -39,11 +39,11 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “Verb-Second Word Order”
 
-Build German statements with the conjugated verb in second position, including inversion after time or place.
+Build German statements with the action verb in Position 2 — even when a time or place word comes first.
 
 ### The Fixed Position-2 Verb Anchor
 
-Peter plans his week in Lindenberg. German statements follow one iron rule: the conjugated verb stays locked in **Position 2** — no matter which Sentence Card moves to the front.
+Peter plans his week in Lindenberg. German statements follow one iron rule: the verb with its matching ending (*conjugated verb*) stays locked in **Position 2** — no matter which Sentence Card moves to the front (subject and verb simply swap places).
 
 Picture: Sentence Cards for verb-second order: Sentence A shows Peter (Pos. 1), wohnt (Pos. 2 Verb), heute in Lindenberg (Rest). Sentence B shows Heute (Pos. 1), wohnt (Pos. 2 Verb), Peter (Subject), in Lindenberg (Rest). Caption: When time or place moves to Position 1, the subject slides directly behind the Verb Anchor.
 
