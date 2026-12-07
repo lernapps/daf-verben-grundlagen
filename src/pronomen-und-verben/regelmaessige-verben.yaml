@@ -15,13 +15,13 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Am Montag geht Peter mit Lukas in die 6. Klasse in Lindenberg. Sie treffen Nadia: *Ich wohne hier, ich lerne Deutsch und wir spielen zusammen Tischtennis.*"
-          en: "On Monday Peter starts Year 6 in Lindenberg with Lukas. They meet Nadia: *Ich wohne hier, ich lerne Deutsch und wir spielen zusammen Tischtennis.*"
+          de: "Am Montag geht Peter mit Lukas in die 6. Klasse in Lindenberg. Sie treffen Nadia: *Ich wohne hier, ich lerne Deutsch und wir spielen zusammen Tischtennis.* Jedes deutsche Verb startet mit der Grundform im Wörterbuch (**Infinitiv**, meist auf **-en**, wie *lern-en*). Nimm **-en** weg, dann bleibt der **Stamm** (*lern-*), an den du die passende Endung hängst."
+          en: "On Monday Peter starts Year 6 in Lindenberg with Lukas. They meet Nadia: *Ich wohne hier, ich lerne Deutsch und wir spielen zusammen Tischtennis.* Every German verb starts with a dictionary base form (the **infinitive**, usually ending in **-en**, like *lern-en*). Drop **-en** to get the **stem** (*lern-*), then snap on the ending for the person."
       - type: single-choice
         id: regelmaessig-einstieg
         text:
-          de: "Der Infinitiv ist *lernen* (Stamm: *lern-*). Wie lautet die Form für *du*?"
-          en: "The infinitive is *lernen* (stem: *lern-*). What is the form for *du*?"
+          de: "Die Grundform ist lernen (Stamm: lern-). Wie lautet die Form für du?"
+          en: "The base form (infinitive) is lernen (stem: lern-). What is the form for du?"
         options:
           - text:
               de: du lernst

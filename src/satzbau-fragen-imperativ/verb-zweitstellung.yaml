@@ -3,8 +3,8 @@ title:
   de: Verb-Zweitstellung im Hauptsatz
   en: Verb-Second Word Order
 description:
-  de: "Deutsche Aussagesätze mit dem konjugierten Verb auf Position 2 bauen — auch mit Zeit oder Ort auf Position 1 (Inversion)."
-  en: "Build German statements with the conjugated verb in second position, including inversion after time or place."
+  de: "Deutsche Aussagesätze mit dem Verb auf Position 2 bauen — auch wenn Zeit oder Ort nach vorn rutschen."
+  en: "Build German statements with the action verb in Position 2 — even when a time or place word comes first."
 competencies: [verb-zweitstellung]
 blocks:
   - type: section
@@ -15,8 +15,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Peter plant seine Woche in Lindenberg. Im deutschen Aussagesatz gilt eine eiserne Regel: Das konjugierte Verb bleibt auf **Position 2** verankert — egal welche Satzkarte nach vorn rutscht."
-          en: "Peter plans his week in Lindenberg. German statements follow one iron rule: the conjugated verb stays locked in **Position 2** — no matter which Sentence Card moves to the front."
+          de: "Peter plant seine Woche in Lindenberg. Im deutschen Aussagesatz gilt eine eiserne Regel: Das Verb mit seiner passenden Endung bleibt auf **Position 2** verankert — egal welche Satzkarte nach vorn rutscht (Subjekt und Verb tauschen dann einfach den Platz)."
+          en: "Peter plans his week in Lindenberg. German statements follow one iron rule: the verb with its matching ending (*conjugated verb*) stays locked in **Position 2** — no matter which Sentence Card moves to the front (subject and verb simply swap places)."
       - type: figure
         image: images/sentence-cards-v2.svg
         source:

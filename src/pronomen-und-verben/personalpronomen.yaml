@@ -1,10 +1,10 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title:
-  de: Personalpronomen im Nominativ
-  en: Personal Pronouns (Nominative)
+  de: "Personalpronomen: Wer handelt? (Nominativ)"
+  en: "Subject Pronouns: Who Does It? (Nominative)"
 description:
   de: "Die deutschen Subjektpronomen (ich, du, er, sie, es, wir, ihr, sie, Sie) bei Familie Weber in Lindenberg sicher verwenden."
-  en: "Use German nominative subject pronouns (ich, du, er, sie, es, wir, ihr, sie, Sie) with the Weber family in Lindenberg."
+  en: "Use German subject pronouns (ich, du, er, sie, es, wir, ihr, sie, Sie) with the Weber family in Lindenberg."
 competencies: [personalpronomen-nominativ]
 blocks:
   - type: section
@@ -55,12 +55,12 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Das Personalpronomen im Nominativ steht auf der Subjektkarte: Es zeigt, wer handelt. Achte auf die drei Bedeutungen von sie / Sie."
-          en: "A nominative personal pronoun sits on the Subject Card: it tells you who does the action. Watch the three uses of sie / Sie."
+          de: "Wer macht die Handlung? Diese Grundform heißt auf Deutsch **Nominativ** und steht auf der Subjektkarte. Achte auf die drei Bedeutungen von sie / Sie."
+          en: "Who does the action? German calls this 'who-does-it' form the **nominative** — it sits on the Subject Card. Watch the three uses of sie / Sie."
       - type: table
         caption:
           de: Personalpronomen im Nominativ
-          en: Nominative personal pronouns
+          en: Subject pronouns (nominative)
         header:
           - de: Pronomen
             en: Pronoun

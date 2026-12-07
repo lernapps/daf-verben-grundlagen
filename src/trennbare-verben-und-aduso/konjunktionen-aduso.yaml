@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title:
-  de: Position-0-Konjunktionen (ADUSO)
-  en: Coordinating Conjunctions (Position 0)
+  de: "Bindewörter auf Position 0 (ADUSO)"
+  en: "Joining Words in Position 0 (ADUSO)"
 description:
   de: "Zwei Hauptsätze mit und, oder, aber, denn und sondern verbinden — die Verb-Zweitstellung bleibt unverändert."
   en: "Connect main clauses with und, oder, aber, denn, and sondern without changing Position-2 word order."
@@ -16,7 +16,7 @@ blocks:
       - type: text
         text:
           de: "Peter schreibt seiner Oma eine Nachricht über seine erste Woche in Lindenberg. Mit fünf kleinen Bindewörtern (**aber, denn, und, sondern, oder** — kurz **ADUSO**) verbindet er zwei Sätze, ohne die Wortstellung zu verändern."
-          en: "Peter writes his grandma a message about his first week in Lindenberg. With five small connecting words (**aber, denn, und, sondern, oder** — short **ADUSO**), he links two sentences without changing word order."
+          en: "Peter writes his grandma a message about his first week in Lindenberg. With five small joining words (*conjunctions*: **aber, denn, und, sondern, oder** — short **ADUSO**), he links two sentences without changing word order."
       - type: figure
         image: images/sentence-cards-aduso.svg
         source:
@@ -27,13 +27,13 @@ blocks:
           de: "Position-0-Brücke ADUSO: Satz 1 Peter ist müde, dann Pos. 0 aber, dann Pos. 1 er, Pos. 2 lernt, Rest weiter."
           en: "Position-0 bridge ADUSO: Clause 1 Peter ist müde, then Pos. 0 aber, then Pos. 1 er, Pos. 2 lernt, Rest weiter."
         caption:
-          de: "ADUSO-Konjunktionen stehen auf Position 0 — danach startet ganz normal Position 1 + Position 2."
-          en: "ADUSO conjunctions sit in Position 0 — after them, Position 1 + Position 2 start fresh as normal."
+          de: "ADUSO-Bindewörter stehen auf Position 0 — danach startet ganz normal Position 1 + Position 2."
+          en: "ADUSO joining words sit in Position 0 — after them, Position 1 + Position 2 start fresh as normal."
       - type: single-choice
         id: aduso-einstieg
         text:
-          de: "Wie verbindet Peter diese beiden Sätze richtig mit *denn* (because): *Peter lernt viel. Er wohnt jetzt in Lindenberg.*"
-          en: "How does Peter connect these two sentences correctly with *denn* (because): *Peter lernt viel. Er wohnt jetzt in Lindenberg.*"
+          de: "Wie verbindet Peter diese beiden Sätze richtig mit denn (because): Peter lernt viel. Er wohnt jetzt in Lindenberg."
+          en: "How does Peter connect these two sentences correctly with denn (because): Peter lernt viel. Er wohnt jetzt in Lindenberg."
         options:
           - text:
               de: "Peter lernt viel, denn er wohnt jetzt in Lindenberg."
@@ -54,16 +54,16 @@ blocks:
               en: "Peter lernt viel, denn er jetzt in Lindenberg wohnt."
             correct: false
             info:
-              de: "Verben am Satzende gibt es erst bei weil (Nebensatz), nicht bei denn."
-              en: "Verb-final word order happens with weil (subordinate clause), not with denn."
+              de: "Verben am Satzende gibt es erst bei weil-Sätzen, nicht bei denn."
+              en: "Kicking the verb to the end happens with weil-clauses, not with denn."
         explanation:
           de: "Merke das Kürzel ADUSO: aber, denn, und, sondern, oder. Alle fünf besetzen Position 0 und lassen Position 1 und Position 2 unberührt."
           en: "Remember the acronym ADUSO: aber, denn, und, sondern, oder. All five sit in Position 0 and leave Position 1 and Position 2 untouched."
   - type: section
     id: regel
     title:
-      de: Die fünf ADUSO-Konjunktionen im Überblick
-      en: The Five ADUSO Conjunctions at a Glance
+      de: Die fünf ADUSO-Bindewörter im Überblick
+      en: The Five ADUSO Joining Words at a Glance
     blocks:
       - type: table
         caption:
@@ -99,8 +99,8 @@ blocks:
               en: "**S** · sondern"
             - de: but rather (nach nicht/kein, mit Komma)
               en: but rather (after nicht/kein, with comma)
-            - de: Peter kommt nicht aus London, **sondern** er kommt aus Boston.
-              en: Peter kommt nicht aus London, **sondern** er kommt aus Boston.
+            - de: Peter kommt nicht aus Deutschland, **sondern** er kommt aus England.
+              en: Peter kommt nicht aus Deutschland, **sondern** er kommt aus England.
           - - de: "**O** · oder"
               en: "**O** · oder"
             - de: or (Alternative, kein Komma nötig)

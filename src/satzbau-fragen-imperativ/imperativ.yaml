@@ -15,8 +15,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Wie bei der Ja-/Nein-Frage steht das Verb im Imperativ auf **Position 1**. Je nachdem, wen man anspricht, gibt es drei Formen: **du**, **ihr** und **Sie**."
-          en: "Just like in yes/no questions, the verb stands in **Position 1** in the imperative. Depending on who you address, German has three forms: **du**, **ihr**, and **Sie**."
+          de: "Für Tipps, Bitten und Anweisungen (**Imperativ**) steht das Verb genau wie bei der Ja-/Nein-Frage auf **Position 1**. Je nachdem, wen man anspricht, gibt es drei Formen: **du**, **ihr** und **Sie**."
+          en: "For giving tips, commands, or polite requests (the **imperative**), the verb stands in **Position 1**, just like in yes/no questions. Depending on who you address, German has three forms: **du**, **ihr**, and **Sie**."
       - type: single-choice
         id: imperativ-einstieg
         text:
