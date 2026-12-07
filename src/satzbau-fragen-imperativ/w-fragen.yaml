@@ -94,8 +94,8 @@ blocks:
               en: "**woher**"
             - de: where from (Herkunft)
               en: where from (origin)
-            - de: Woher kommst du? — Aus den USA.
-              en: Woher kommst du? — Aus den USA.
+            - de: Woher kommst du? — Aus England.
+              en: Woher kommst du? — Aus England.
           - - de: "**wohin**"
               en: "**wohin**"
             - de: where to (Ziel)
@@ -125,7 +125,7 @@ blocks:
           de: Wähle das passende Fragewort für jede Frage.
           en: Choose the right question word for each question.
         items:
-          - source: "Where are you from, Peter? — From Boston."
+          - source: "Where are you from, Peter? — From England."
             target: "[Woher] kommst du, Peter?"
             distractors: [[Wo, Wohin]]
           - source: "Where are you going now? — To the bakery."
